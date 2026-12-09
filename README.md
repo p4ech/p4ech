@@ -38,6 +38,17 @@ Software Engineering graduate (B.Eng.), currently pursuing an **MSc in Cybersecu
 
 ---
 
+# 📂 Featured Projects
+
+| Project | Description |
+|---|---|
+| [sigma-detections](https://github.com/Hans226/sigma-detections) | Sigma rules for Windows events, mapped to MITRE ATT&CK, validated in CI |
+| [windows-event-analyzer](https://github.com/Hans226/windows-event-analyzer) | Rebuilds an incident timeline from exported Windows Security events |
+| [ssh-log-analyzer](https://github.com/Hans226/ssh-log-analyzer) | Detects SSH brute force and possible compromise in auth.log |
+| [email-header-analyzer](https://github.com/Hans226/email-header-analyzer) | Scores .eml files for phishing indicators |
+
+---
+
 # 💻 Tech Stack
 
 ### Languages & Dev
