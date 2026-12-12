@@ -40,8 +40,8 @@ Software Engineering graduate (B.Eng.), currently pursuing an **MSc in Cybersecu
 
 # 📜 Certyfications
 
-* **CIE - Cybersecurity Basic** - IBM SkillsBuild
-* **CIE - Cybersecurity Advanced** - IBM SkillsBuild
+* **CIE - Cybersecurity Basic** · IBM SkillsBuild
+* **CIE - Cybersecurity Advanced** · IBM SkillsBuild
 
 ---
 
