@@ -62,20 +62,11 @@ Software Engineering graduate (B.Eng.), currently pursuing an **MSc in Cybersecu
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![Windows](https://img.shields.io/badge/Windows%2010%2F11-0078D6?style=for-the-badge&logo=windows11&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Kali](https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Virtual Machines](https://img.shields.io/badge/Virtual_Machines-607078?style=for-the-badge&logo=virtualbox&logoColor=white)
 
 ### Networking
-![TCP/IP](https://img.shields.io/badge/TCP%2FIP-1F6FEB?style=for-the-badge)
-![DNS](https://img.shields.io/badge/DNS-1F6FEB?style=for-the-badge)
-![DHCP](https://img.shields.io/badge/DHCP-1F6FEB?style=for-the-badge)
-![SSH](https://img.shields.io/badge/SSH-1F6FEB?style=for-the-badge)
-![RDP](https://img.shields.io/badge/RDP-1F6FEB?style=for-the-badge)
-![SMB](https://img.shields.io/badge/SMB-1F6FEB?style=for-the-badge)
-![SPF / DKIM / DMARC](https://img.shields.io/badge/SPF%20%2F%20DKIM%20%2F%20DMARC-1F6FEB?style=for-the-badge)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
-
-### Security Tools
-![Kali](https://img.shields.io/badge/Kali-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
 
 ### Dev Tools
