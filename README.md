@@ -29,12 +29,12 @@ Software Engineering graduate (B.Eng.), currently pursuing an **MSc in Cybersecu
 
 | Period | Role | What I did |
 |---|---|---|
-| 09.2026 – present | Production Systems Specialist, Alupol Packaging Kęty | Supporting deployment and configuration of an MES system, managing production parameters, troubleshooting and fixing failures |
-| 08.2025 – 09.2025 | Production Data Systems Technician, Alupol Films | Operating an industrial computer for production data capture, verifying data correctness, supporting system failures |
-| 07.2025 – 08.2025 | IT Specialist, Aksam | Administering IT infrastructure, networks and servers, end-user technical support |
-| 07.2024 – 09.2024 | CCTV Monitoring Operator, Securitas Polska | Operating and administering a monitoring system, camera configuration, basic diagnostics and repair of computer hardware |
-| 03.2023 – 09.2023 | POS Systems Administrator, Delfin | Administering and configuring POS systems, managing the product database |
-| 07.2022 – 09.2022 | Controller Programmer, Tech Sterowniki | Programming controllers and testing software |
+| 09.2026 – present | Production Systems Specialist| Supporting deployment and configuration of an MES system, managing production parameters, troubleshooting and fixing failures |
+| 08.2025 – 09.2025 | Production Data Systems Technician| Operating an industrial computer for production data capture, verifying data correctness, supporting system failures |
+| 07.2025 – 08.2025 | IT Specialist| Administering IT infrastructure, networks and servers, end-user technical support |
+| 07.2024 – 09.2024 | CCTV Monitoring Operator| Operating and administering a monitoring system, camera configuration, basic diagnostics and repair of computer hardware |
+| 03.2023 – 09.2023 | POS Systems Administrator| Administering and configuring POS systems, managing the product database |
+| 07.2022 – 09.2022 | Controller Programmer| Programming controllers and testing software |
 
 ---
 
@@ -44,17 +44,6 @@ Software Engineering graduate (B.Eng.), currently pursuing an **MSc in Cybersecu
 |---|---|---|
 | CIE - Cybersecurity Basic | IBM SkillsBuild | Dec 2026 |
 | CIE - Cybersecurity Advanced | IBM SkillsBuild | Dec 2026 |
-
----
-
-# 📂 Featured Projects
-
-| Project | Description |
-|---|---|
-| [sigma-detections](https://github.com/Hans226/sigma-detections) | Sigma rules for Windows events, mapped to MITRE ATT&CK, validated in CI |
-| [windows-event-analyzer](https://github.com/Hans226/windows-event-analyzer) | Rebuilds an incident timeline from exported Windows Security events |
-| [ssh-log-analyzer](https://github.com/Hans226/ssh-log-analyzer) | Detects SSH brute force and possible compromise in auth.log |
-| [email-header-analyzer](https://github.com/Hans226/email-header-analyzer) | Scores .eml files for phishing indicators |
 
 ---
 
